@@ -75,7 +75,7 @@ export default function ZelpLanding() {
             <h1 className="hero-title">Zelp</h1>
 
             <p className="hero-sub">
-              YieldShares turn a liquidity position into a plain ERC-20 you can trade, lend or post as collateral. Private routing brings crypto and tokenized stocks on chain without broadcasting your order.
+              Earn steady yield on your crypto and stocks without locking them up, borrow cash against your holdings, and trade privately.
             </p>
 
             <div className="hero-actions">
@@ -86,15 +86,15 @@ export default function ZelpLanding() {
             <div className="hero-chips">
               <span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
-                v4 hook vaults
+                Automatic yield
               </span>
               <span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10V6l-8-4Z"/></svg>
-                LP as ERC-20
+                Withdraw anytime
               </span>
               <span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M4 17 9 7l3 6 3-3 5 7"/></svg>
-                Intent routing
+                Private trading
               </span>
             </div>
           </div>
@@ -200,8 +200,8 @@ export default function ZelpLanding() {
         <div className="wrap">
           <div className="sec-head">
             <span className="eyebrow">Core features</span>
-            <h2>Three rails for <em>private, composable</em> markets</h2>
-            <p className="sec-lead">YieldShares, direct liquidity provision, and private execution for crypto and tokenized real-world assets.</p>
+            <h2>Three simple ways to <em>grow and use</em> your money</h2>
+            <p className="sec-lead">Earn yield, borrow cash without selling, and trade crypto or stocks privately.</p>
           </div>
 
           <div className="feat">
@@ -251,9 +251,9 @@ export default function ZelpLanding() {
       <section className="section" id="overview">
         <div className="wrap">
           <div className="sec-head">
-            <span className="eyebrow">Platform overview</span>
-            <h2>From vault deposit to <em>hook-powered</em> YieldShares</h2>
-            <p className="sec-lead">Four contracts, one path. Every step is a call you can read on the explorer.</p>
+            <span className="eyebrow">How it works</span>
+            <h2>From deposit to <em>earning yield</em> in 4 steps</h2>
+            <p className="sec-lead">No lockups, no waiting. Put your assets to work and take them out whenever you want.</p>
           </div>
 
           <div className="pipe">
@@ -295,8 +295,8 @@ export default function ZelpLanding() {
         <div className="wrap">
           <div className="sec-head">
             <span className="eyebrow">Private trading</span>
-            <h2>Crypto and tokenized stocks, <em>one liquidity layer</em></h2>
-            <p className="sec-lead">The real tokenized assets on Solana, equities and metals. Prices come from the market, refreshed on load.</p>
+            <h2>Crypto and stocks, <em>all in one place</em></h2>
+            <p className="sec-lead">Trade popular stocks, ETFs, and crypto on Solana with live market prices.</p>
           </div>
 
           <div className="stock-grid">
@@ -435,7 +435,7 @@ export default function ZelpLanding() {
               <img src="/logo.png" alt="Zelp Logo" className="brand-mark" style={{ padding: 0, objectFit: 'cover' }} />
               <span className="brand-name">Zelp</span>
             </div>
-            <p>Liquid yield and private markets on Solana. Deposit a pool asset, hold a tradeable ERC-20, redeem any block.</p>
+            <p>Earn yield and trade crypto or stocks on Solana. Deposit anytime, withdraw anytime.</p>
           </div>
           <div className="foot-cols">
             <div className="foot-col">
