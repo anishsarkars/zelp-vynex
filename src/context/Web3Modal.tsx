@@ -18,7 +18,7 @@ const robinhoodChain = {
 // 3. Create a metadata object
 const metadata = {
   name: 'Zelp',
-  description: 'YieldShares and Morpho Markets on Robinhood Chain',
+  description: 'YieldShares and Morpho Markets on Solana',
   url: 'https://zelpp.vercel.app',
   icons: ['https://zelpp.vercel.app/logo.png']
 }

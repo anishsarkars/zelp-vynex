@@ -29,14 +29,6 @@ const stats = [
 ];
 
 export default function ZelpLanding() {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText('0x070f0249d81785445EBD049c69B10AA882c4bc87');
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
-
   return (
     <>
       <BackgroundVideo src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260423_084718_72a17915-4964-4059-afcd-22d59399b72e.mp4" />
@@ -77,7 +69,7 @@ export default function ZelpLanding() {
           <div className="hero-glass">
             <span className="pill">
               <span className="dot" />
-              Built on <b>Robinhood Chain</b>
+              Built on <b>Solana</b>
             </span>
 
             <h1 className="hero-title">Zelp</h1>
@@ -104,12 +96,6 @@ export default function ZelpLanding() {
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M4 17 9 7l3 6 3-3 5 7"/></svg>
                 Intent routing
               </span>
-            </div>
-
-            <div className="ca-chip" onClick={handleCopy} role="button" tabIndex={0} suppressHydrationWarning>
-              <span className="ca-label">CA</span>
-              <span className="ca-value">0x070f0249d81785445EBD049c69B10AA882c4bc87</span>
-              <span className="ca-copy">{copied ? 'Copied!' : 'Copy'}</span>
             </div>
           </div>
         </div>
@@ -310,7 +296,7 @@ export default function ZelpLanding() {
           <div className="sec-head">
             <span className="eyebrow">Private trading</span>
             <h2>Crypto and tokenized stocks, <em>one liquidity layer</em></h2>
-            <p className="sec-lead">The real tokenized assets on Robinhood Chain, equities and metals. Prices come from the market, refreshed on load.</p>
+            <p className="sec-lead">The real tokenized assets on Solana, equities and metals. Prices come from the market, refreshed on load.</p>
           </div>
 
           <div className="stock-grid">
@@ -352,7 +338,7 @@ export default function ZelpLanding() {
             <article className="step">
               <div className="step-n">STEP 01</div>
               <h3>Connect and deposit</h3>
-              <p>Connect a wallet on Robinhood Chain, approve the asset once, and deposit into a listed vault.</p>
+              <p>Connect a wallet on Solana, approve the asset once, and deposit into a listed vault.</p>
             </article>
             <article className="step">
               <div className="step-n">STEP 02</div>
@@ -435,7 +421,7 @@ export default function ZelpLanding() {
             </details>
             <details>
               <summary>What is deployed right now?</summary>
-              <p><b>16 vaults</b> are live on Robinhood Chain mainnet: 15 from the factory at 0xee57…D199, plus a routed USDG vault that forwards deposits into Morpho. An earlier USDG vault is retired; it still redeems and the app lists it as retired. Every figure in the app is read from those contracts at load. Two different fees apply: the factory vaults take <b>10% of harvested fee income</b>, capped at 20% in the contract, and the routed USDG vault takes <b>2% of the gain</b>. Neither ever touches principal. The contracts have not been audited.</p>
+              <p><b>16 vaults</b> are live on Solana mainnet: 15 from the factory at 0xee57…D199, plus a routed USDG vault that forwards deposits into Morpho. An earlier USDG vault is retired; it still redeems and the app lists it as retired. Every figure in the app is read from those contracts at load. Two different fees apply: the factory vaults take <b>10% of harvested fee income</b>, capped at 20% in the contract, and the routed USDG vault takes <b>2% of the gain</b>. Neither ever touches principal. The contracts have not been audited.</p>
             </details>
           </div>
         </div>
@@ -449,7 +435,7 @@ export default function ZelpLanding() {
               <img src="/logo.png" alt="Zelp Logo" className="brand-mark" style={{ padding: 0, objectFit: 'cover' }} />
               <span className="brand-name">Zelp</span>
             </div>
-            <p>Liquid yield and private markets on Robinhood Chain. Deposit a pool asset, hold a tradeable ERC-20, redeem any block.</p>
+            <p>Liquid yield and private markets on Solana. Deposit a pool asset, hold a tradeable ERC-20, redeem any block.</p>
           </div>
           <div className="foot-cols">
             <div className="foot-col">
@@ -475,7 +461,6 @@ export default function ZelpLanding() {
         </div>
         <div className="wrap foot-bottom">
           <span>© 2026 Zelp. Experimental software. Not investment advice.</span>
-          <span style={{ fontFamily: 'var(--mono)', fontSize: 12 }}>CA: 0x070f0249d81785445EBD049c69B10AA882c4bc87</span>
         </div>
       </footer>
 

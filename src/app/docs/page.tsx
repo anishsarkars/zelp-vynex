@@ -81,7 +81,7 @@ export default function DocsPage() {
 
           <div className="notice" style={{ margin: '26px 0', padding: '20px', background: 'var(--green-soft)', borderRadius: '12px', display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
             <svg viewBox="0 0 24 24" fill="none" stroke="var(--green-deep)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ width: '24px', height: '24px', flexShrink: 0, marginTop: '2px' }}><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
-            <span style={{ fontSize: '14px', color: 'var(--ink-2)', lineHeight: 1.5 }}><b>Status.</b> 16 vaults are live on Robinhood Chain mainnet: 15 deployed by the factory, plus a routed USDG vault that forwards deposits into Morpho Blue. An earlier USDG vault is retired: it still redeems and the app still lists it, marked, but it is not somewhere to deposit. The app reads all of them directly. The contracts pass a full test suite but have not been through a third-party audit. Private routing is designed and not yet shipped; vaults came first.</span>
+            <span style={{ fontSize: '14px', color: 'var(--ink-2)', lineHeight: 1.5 }}><b>Status.</b> 16 vaults are live on Solana mainnet: 15 deployed by the factory, plus a routed USDG vault that forwards deposits into Morpho Blue. An earlier USDG vault is retired: it still redeems and the app still lists it, marked, but it is not somewhere to deposit. The app reads all of them directly. The contracts pass a full test suite but have not been through a third-party audit. Private routing is designed and not yet shipped; vaults came first.</span>
           </div>
 
           <h2 id="yieldshares" style={{ fontFamily: 'var(--serif)', fontSize: '28px', fontWeight: 400, marginTop: '48px', marginBottom: '16px' }}>YieldShares</h2>
@@ -158,7 +158,7 @@ export default function DocsPage() {
               <tr style={{ borderBottom: '1px solid var(--line-2)' }}><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Can withdrawals be paused or blocked?</td><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>No. There is no pause function and no owner check on <code>withdraw</code> or <code>redeem</code>.</td></tr>
               <tr style={{ borderBottom: '1px solid var(--line-2)' }}><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Hard cap on that cut</td><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>20%, enforced in the contract</td></tr>
               <tr style={{ borderBottom: '1px solid var(--line-2)' }}><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Pool fee tiers</td><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>0.01% / 0.05% / 0.3% / 1%</td></tr>
-              <tr style={{ borderBottom: '1px solid var(--line-2)' }}><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Chain</td><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Robinhood Chain (chainId 4663)</td></tr>
+              <tr style={{ borderBottom: '1px solid var(--line-2)' }}><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Chain</td><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Solana</td></tr>
               <tr style={{ borderBottom: '1px solid var(--line-2)' }}><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>Withdrawal delay</td><td style={{ padding: '12px 8px', color: 'var(--ink-2)' }}>none</td></tr>
             </tbody>
           </table>
@@ -184,7 +184,6 @@ cast send $FACTORY "createVault(address,string,string)" \
       <footer className="footer">
         <div className="wrap foot-bottom" style={{ marginTop: 0, borderTop: 0 }}>
           <span>© 2026 Zelp. Experimental software. Not investment advice.</span>
-          <span style={{ fontFamily: 'var(--mono)', fontSize: 12 }}>CA: 0x070f0249d81785445EBD049c69B10AA882c4bc87</span>
         </div>
       </footer>
     </>

@@ -74,7 +74,7 @@ export default function BorrowPage() {
             <div className="right">
               <span className="pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.72)', borderRadius: '999px', padding: '7px 15px', fontSize: '13.5px', fontWeight: 500, color: 'var(--ink-2)', backdropFilter: 'var(--blur)' }}>
                 <span className="dot" style={{ width: '7px', height: '7px', borderRadius: '50%', background: 'var(--green)', boxShadow: '0 0 0 3px rgba(62,122,75,.22)' }} /> 
-                <b>Robinhood Chain</b>
+                <b>Solana</b>
               </span>
             </div>
           </div>
@@ -171,7 +171,6 @@ export default function BorrowPage() {
       <footer className="footer">
         <div className="wrap foot-bottom" style={{ marginTop: 0, borderTop: 0 }}>
           <span>© 2026 Zelp. Experimental software. Not investment advice.</span>
-          <span style={{ fontFamily: 'var(--mono)', fontSize: 12 }}>CA: 0x070f0249d81785445EBD049c69B10AA882c4bc87</span>
         </div>
       </footer>
     </>

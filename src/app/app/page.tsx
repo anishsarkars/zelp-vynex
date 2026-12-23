@@ -216,13 +216,13 @@ export default function AppPage() {
           <div className="app-head" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '40px' }}>
             <div style={{ maxWidth: '640px' }}>
               <h1 style={{ fontFamily: 'var(--serif)', fontSize: '42px', fontWeight: 400, letterSpacing: '-0.02em', marginBottom: '16px' }}>YieldShares</h1>
-              <p style={{ fontSize: '16px', color: 'var(--ink-2)', lineHeight: 1.6, marginBottom: '16px' }}>Deposit a pool asset, hold a tradeable ERC-20, redeem at the on-chain price. Every figure below is read from <span>Robinhood Chain</span>.</p>
+              <p style={{ fontSize: '16px', color: 'var(--ink-2)', lineHeight: 1.6, marginBottom: '16px' }}>Deposit a pool asset, hold a tradeable ERC-20, redeem at the on-chain price. Every figure below is read from <span>Solana</span>.</p>
               <p className="app-hint" style={{ fontSize: '13.5px', color: 'var(--ink-2)', lineHeight: 1.5, padding: '16px', background: 'rgba(25,25,25,0.6)', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.08)' }}><b>Holding USDG?</b> That is the chain's dollar. It has its own vault, <b>ys-USDG</b>, first in the list and already selected in the form. Pick an amount and deposit. You do not need to own a stock.</p>
             </div>
             <div className="right">
               <span className="pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.72)', borderRadius: '999px', padding: '7px 15px', fontSize: '13.5px', fontWeight: 500, color: 'var(--ink-2)', backdropFilter: 'var(--blur)' }}>
                 <span className="dot" style={{ width: '7px', height: '7px', borderRadius: '50%', background: 'var(--green)', boxShadow: '0 0 0 3px rgba(62,122,75,.22)' }} /> 
-                <b>Robinhood Chain</b>
+                <b>Solana</b>
               </span>
             </div>
           </div>
@@ -376,7 +376,6 @@ export default function AppPage() {
       <footer className="footer">
         <div className="wrap foot-bottom" style={{ marginTop: 0, borderTop: 0 }}>
           <span>© 2026 Zelp. Experimental software. Not investment advice.</span>
-          <span style={{ fontFamily: 'var(--mono)', fontSize: 12 }}>CA: 0x070f0249d81785445EBD049c69B10AA882c4bc87</span>
         </div>
       </footer>
     </>

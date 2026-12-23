@@ -10,7 +10,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Zelp — Liquid yield and private markets",
-  description: "YieldShares turn a liquidity position into a plain ERC-20 you can trade, lend or post as collateral. Private routing for crypto and tokenized stocks on Robinhood Chain.",
+  description: "YieldShares turn a liquidity position into a plain ERC-20 you can trade, lend or post as collateral. Private routing for crypto and tokenized stocks on Solana.",
   openGraph: {
     title: "Zelp — Liquid yield and private markets",
     description: "LP positions as tradeable ERC-20 YieldShares, plus private execution for crypto and tokenized stocks.",

@@ -3,7 +3,7 @@ export const APP_CONFIG = {
   ticker: "ZELP",
   
   chain: {
-    name: "Robinhood Chain",
+    name: "Solana",
     chainId: 4663,
     rpc: "https://robinhood-rpc.publicnode.com",
     rpcs: [
